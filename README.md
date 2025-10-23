@@ -1,6 +1,6 @@
 # Brain Tumor Detection using CNN and Transfer Learning 🧠
 
-This project implements a deep learning model to classify MRI brain scans into four categories: **glioma, meningioma, pituitary tumor, and no tumor**. Leveraging **VGG16 transfer learning** with image augmentation, the model achieves an overall accuracy of **~89%** on the test set and demonstrates strong performance across all tumor types.
+This project implements a deep learning model to classify MRI brain scans into four categories: **glioma, meningioma, pituitary tumor, and no tumor**. Leveraging **VGG16 Transfer Learning** with image augmentation, the model achieves an overall accuracy of **~89%** on the test set and demonstrates strong performance across all tumor types.
 
 ---
 

@@ -1,7 +1,7 @@
 import numpy as np
 import random
 from PIL import Image
-from tensorflow.keras.models import load_model
+from keras.models import load_model
 import streamlit as st
 
 model = load_model('brain_tumor_model.h5')
