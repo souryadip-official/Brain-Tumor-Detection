@@ -27,7 +27,7 @@ if uploaded_image is not None:
     
     with col1:
         # This is just for showing the image
-        resized_img = image.resize((128,128))
+        resized_img = image.resize((256,256))
         st.image(resized_img)
     
     with col2:
